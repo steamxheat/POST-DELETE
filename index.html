@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Посты</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Посты</h1>
+    <p>Добавляйте посты и сохраняйте понравившиеся в избранное.</p>
+    <form id="post-form" novalidate>
+      <label for="title">Заголовок</label>
+      <input id="title" name="title" required aria-describedby="title-error">
+      <p id="title-error" class="field-error" aria-live="polite"></p>
+      <label for="body">Текст</label>
+      <textarea id="body" name="body" rows="3" required aria-describedby="body-error"></textarea>
+      <p id="body-error" class="field-error" aria-live="polite"></p>
+      <button id="publish" type="submit">Опубликовать</button>
+    </form>
+    <p class="note">JSONPlaceholder — тестовый API. Добавленные и удалённые посты сбрасываются после обновления страницы. Избранное сохраняется в браузере.</p>
+    <p id="loading" role="status" hidden>Загрузка...</p>
+    <p id="error" role="alert" hidden></p>
+    <h2>Список постов</h2>
+    <div id="posts"></div>
+  </main>
+</body>
+</html>
